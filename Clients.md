@@ -1,17 +1,28 @@
-# Client
-## CSGOClient
-### `class TrackerGG.CSGOClient(api_key: str)`
-### **Parameters**:
-* **api_key** `(str)` - Tracker API Key
+# CSGOClient
+**`class TrackerGG.CSGOClient(api_key: str)`**
+
+A class for interacting with the Tracker CSGO API.   
+This class contains the Tracker API Key, Event Loop, and HTTP Client for interacting with TrackerAPI.
+
 
 <br>
 
-### **Methods**
-* **`await get_profile(identifier: str)`**
+## **Parameters**:
+* **api_key** (str) - Tracker API Key
+
+<br>
+
+## **Methods**
+
+### **`await get_profile(identifier: str) -> CSGOProfile`**
+
+Returns career stats for an CSGO player.
 
 **Parameters**:
-* **api_key** `(str)` - Tracker API Key
+* **identifier** (str)
 
-This function is a [coroutine](https://docs.python.org/3/library/asyncio-task.html#coroutine).
+Returns:
+* CSGO Player's stats
 
-Return [CSGOProfile]() object
+Return Type:
+* [CSGOProfile]()
