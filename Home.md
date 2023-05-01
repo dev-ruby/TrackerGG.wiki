@@ -15,7 +15,7 @@ profile = asyncio.run(client.get_profile("PLAYER_NAME OR ID"))
 
 print(profile.segments[0].stats.time_played)
 ```
-## **Output**
+**Output**
 ```
 Name : Time Played
 Value : 1,236h
